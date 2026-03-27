@@ -1,7 +1,7 @@
 # Priscila Adhiambo
 **Geospatial Analyst · AI Builder · Nairobi, KE**
 
-I build tools at the intersection of precision agriculture, geospatial intelligence, and AI — mostly for contexts where connectivity is low and stakes are high.
+I build tools at the intersection of precision agriculture, geospatial intelligence, and AI — mostly for contexts where connectivity is low and stakes are high. Every green commit means I am learning something new, and innovating, and growing. Ping me when I stop sharing what I'm up to.
 
 Founder of [Outgrow](https://github.com/PriscahC/outgrow-agritech) · GIS Consultant @ Lima Labs · MSc GIS candidate @ Clark University
 
